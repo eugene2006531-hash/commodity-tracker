@@ -145,7 +145,7 @@
     96.41,
     103.37,
     82.24,
-    82.24
+    86.72
   ],
   "copper": [
     7815.1,
@@ -293,15 +293,15 @@
     4122.4,
     3998.59,
     3693.61,
-    3596.68
+    3643.06
   ],
-  "last_updated": "2026-12-02T17:09:37.854390Z",
+  "last_updated": "2026-12-03T21:16:17.475112Z",
   "meta": {
     "oil": {
       "unit": "USD / barrel",
       "name": "WTI Crude Oil",
       "source": "U.S. EIA daily spot price (PET.RWTC.D)",
-      "observation_date": "2026-11-24",
+      "observation_date": "2026-12-01",
       "frequency": "daily"
     },
     "copper": {
@@ -317,7 +317,7 @@
       "unit": "USD / oz",
       "name": "Gold spot reference",
       "source": "MetalpriceAPI XAU spot reference",
-      "observation_date": "2026-12-02T17:09:37.854390Z",
+      "observation_date": "2026-12-03T21:16:17.475112Z",
       "frequency": "daily"
     },
     "last_run_warnings": [
@@ -357,8 +357,8 @@
   },
   "previous_snapshot": {
     "oil": 82.24,
-    "copper": 14473.1,
-    "gold": 3620.0,
-    "as_of": "2026-12-01T10:18:39.183275Z"
+    "copper": 14508.0,
+    "gold": 3596.68,
+    "as_of": "2026-12-02T17:09:37.854390Z"
   }
 }
