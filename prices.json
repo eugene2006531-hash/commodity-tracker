@@ -293,9 +293,9 @@
     4122.4,
     3998.59,
     3693.61,
-    3737.72
+    3663.94
   ],
-  "last_updated": "2026-12-14T09:46:47.142974Z",
+  "last_updated": "2026-12-15T15:52:31.519816Z",
   "meta": {
     "oil": {
       "unit": "USD / barrel",
@@ -317,7 +317,7 @@
       "unit": "USD / oz",
       "name": "Gold spot reference",
       "source": "MetalpriceAPI XAU spot reference",
-      "observation_date": "2026-12-14T09:46:47.142974Z",
+      "observation_date": "2026-12-15T15:52:31.519816Z",
       "frequency": "daily"
     },
     "last_run_warnings": [
@@ -358,7 +358,7 @@
   "previous_snapshot": {
     "oil": 84.21,
     "copper": 14508.0,
-    "gold": 3730.95,
-    "as_of": "2026-12-13T09:22:52.013008Z"
+    "gold": 3737.72,
+    "as_of": "2026-12-14T09:46:47.142974Z"
   }
 }
