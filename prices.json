@@ -219,7 +219,7 @@
     13542.8,
     14473.1,
     14473.1,
-    14508.0
+    13108.6
   ],
   "gold": [
     1870.87,
@@ -293,9 +293,9 @@
     4122.4,
     3998.59,
     3693.61,
-    3660.65
+    3690.54
   ],
-  "last_updated": "2026-12-17T01:59:27.895882Z",
+  "last_updated": "2026-12-18T01:07:16.353231Z",
   "meta": {
     "oil": {
       "unit": "USD / barrel",
@@ -309,7 +309,7 @@
       "name": "Copper monthly reference",
       "source": "FRED PCOPPUSDM / IMF monthly copper price",
       "source_url": "https://fred.stlouisfed.org/series/PCOPPUSDM",
-      "observation_date": "2026-10-01",
+      "observation_date": "2026-11-01",
       "frequency": "monthly_delayed",
       "warning": "不是 LME 當日 Cash Ask 或 3-month 報價"
     },
@@ -317,7 +317,7 @@
       "unit": "USD / oz",
       "name": "Gold spot reference",
       "source": "MetalpriceAPI XAU spot reference",
-      "observation_date": "2026-12-17T01:59:27.895882Z",
+      "observation_date": "2026-12-18T01:07:16.353231Z",
       "frequency": "daily"
     },
     "last_run_warnings": [
@@ -356,9 +356,9 @@
     }
   },
   "previous_snapshot": {
-    "oil": 84.21,
+    "oil": 77.73,
     "copper": 14508.0,
-    "gold": 3695.65,
-    "as_of": "2026-12-16T09:40:08.293084Z"
+    "gold": 3660.65,
+    "as_of": "2026-12-17T01:59:27.895882Z"
   }
 }
